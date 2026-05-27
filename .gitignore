@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / web
+web/node_modules/
+web/dist/
+web/public/audio/
+
+# OS
+.DS_Store
+
+# Temp
+temp_chunk_*.wav

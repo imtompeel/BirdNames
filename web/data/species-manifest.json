@@ -1,0 +1,730 @@
+{
+  "bittern": {
+    "short": [
+      "/audio/processed/bittern/bittern_short_2.wav",
+      "/audio/processed/bittern/bittern_short_3.wav",
+      "/audio/processed/bittern/bittern_short_4.wav",
+      "/audio/processed/bittern/bittern_short_6.wav",
+      "/audio/processed/bittern/bittern_short_7.wav"
+    ],
+    "long": [
+      "/audio/processed/bittern/bittern_long_1.wav",
+      "/audio/processed/bittern/bittern_long_2.wav",
+      "/audio/processed/bittern/bittern_long_3.wav",
+      "/audio/processed/bittern/bittern_long_4.wav",
+      "/audio/processed/bittern/bittern_long_5.wav",
+      "/audio/processed/bittern/bittern_long_6.wav",
+      "/audio/processed/bittern/bittern_long_7.wav",
+      "/audio/processed/bittern/bittern_long_8.wav",
+      "/audio/processed/bittern/bittern_long_9.wav"
+    ]
+  },
+  "blackbird": {
+    "short": [
+      "/audio/processed/blackbird/blackbird_short_1.wav",
+      "/audio/processed/blackbird/blackbird_short_2.wav",
+      "/audio/processed/blackbird/blackbird_short_3.wav",
+      "/audio/processed/blackbird/blackbird_short_4.wav",
+      "/audio/processed/blackbird/blackbird_short_5.wav",
+      "/audio/processed/blackbird/blackbird_short_6.wav"
+    ],
+    "long": [
+      "/audio/processed/blackbird/blackbird_long_1.wav",
+      "/audio/processed/blackbird/blackbird_long_10.wav",
+      "/audio/processed/blackbird/blackbird_long_11.wav",
+      "/audio/processed/blackbird/blackbird_long_14.wav",
+      "/audio/processed/blackbird/blackbird_long_15.wav",
+      "/audio/processed/blackbird/blackbird_long_16.wav",
+      "/audio/processed/blackbird/blackbird_long_17.wav",
+      "/audio/processed/blackbird/blackbird_long_19.wav",
+      "/audio/processed/blackbird/blackbird_long_2.wav",
+      "/audio/processed/blackbird/blackbird_long_20.wav",
+      "/audio/processed/blackbird/blackbird_long_21.wav",
+      "/audio/processed/blackbird/blackbird_long_23.wav",
+      "/audio/processed/blackbird/blackbird_long_24.wav",
+      "/audio/processed/blackbird/blackbird_long_4.wav",
+      "/audio/processed/blackbird/blackbird_long_5.wav",
+      "/audio/processed/blackbird/blackbird_long_7.wav",
+      "/audio/processed/blackbird/blackbird_long_8.wav",
+      "/audio/processed/blackbird/blackbird_long_9.wav"
+    ]
+  },
+  "blueTit": {
+    "short": [
+      "/audio/processed/blueTit/blueTit_short_1.wav",
+      "/audio/processed/blueTit/blueTit_short_2.wav",
+      "/audio/processed/blueTit/blueTit_short_3.wav",
+      "/audio/processed/blueTit/blueTit_short_4.wav",
+      "/audio/processed/blueTit/blueTit_short_5.wav"
+    ],
+    "long": [
+      "/audio/processed/blueTit/blueTit_long_1.wav",
+      "/audio/processed/blueTit/blueTit_long_2.wav",
+      "/audio/processed/blueTit/blueTit_long_3.wav",
+      "/audio/processed/blueTit/blueTit_long_4.wav",
+      "/audio/processed/blueTit/blueTit_long_5.wav",
+      "/audio/processed/blueTit/blueTit_long_6.wav"
+    ]
+  },
+  "chaffinch": {
+    "short": [
+      "/audio/processed/chaffinch/chaffinch_short_1.wav",
+      "/audio/processed/chaffinch/chaffinch_short_2.wav"
+    ],
+    "long": [
+      "/audio/processed/chaffinch/chaffinch_long_1.wav",
+      "/audio/processed/chaffinch/chaffinch_long_2.wav",
+      "/audio/processed/chaffinch/chaffinch_long_3.wav",
+      "/audio/processed/chaffinch/chaffinch_long_4.wav",
+      "/audio/processed/chaffinch/chaffinch_long_5.wav"
+    ]
+  },
+  "chiffchaff": {
+    "short": [
+      "/audio/processed/chiffchaff/chiffchaff_short_1.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_10.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_11.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_12.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_13.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_14.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_15.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_16.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_17.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_18.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_19.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_2.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_20.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_21.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_22.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_23.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_24.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_25.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_26.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_27.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_28.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_29.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_3.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_30.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_31.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_32.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_33.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_34.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_35.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_36.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_37.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_38.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_39.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_4.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_40.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_41.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_42.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_43.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_44.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_45.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_46.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_47.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_48.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_49.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_5.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_50.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_51.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_52.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_53.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_54.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_55.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_56.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_57.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_58.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_59.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_6.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_60.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_61.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_62.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_63.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_64.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_65.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_66.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_7.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_8.wav",
+      "/audio/processed/chiffchaff/chiffchaff_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/chiffchaff/chiffchaff_long_1.wav",
+      "/audio/processed/chiffchaff/chiffchaff_long_2.wav",
+      "/audio/processed/chiffchaff/chiffchaff_long_3.wav"
+    ]
+  },
+  "cirlBunting": {
+    "short": [
+      "/audio/processed/cirlBunting/cirlBunting_short_1.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_10.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_11.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_2.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_3.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_4.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_5.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_6.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_7.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_8.wav",
+      "/audio/processed/cirlBunting/cirlBunting_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/cirlBunting/cirlBunting_long_1.wav",
+      "/audio/processed/cirlBunting/cirlBunting_long_2.wav"
+    ]
+  },
+  "coalTit": {
+    "short": [
+      "/audio/processed/coalTit/coalTit_short_1.wav",
+      "/audio/processed/coalTit/coalTit_short_2.wav"
+    ],
+    "long": [
+      "/audio/processed/coalTit/coalTit_long_1.wav",
+      "/audio/processed/coalTit/coalTit_long_2.wav",
+      "/audio/processed/coalTit/coalTit_long_3.wav",
+      "/audio/processed/coalTit/coalTit_long_4.wav",
+      "/audio/processed/coalTit/coalTit_long_5.wav",
+      "/audio/processed/coalTit/coalTit_long_6.wav",
+      "/audio/processed/coalTit/coalTit_long_7.wav",
+      "/audio/processed/coalTit/coalTit_long_8.wav",
+      "/audio/processed/coalTit/coalTit_long_9.wav"
+    ]
+  },
+  "cornbunting": {
+    "short": [
+      "/audio/processed/cornbunting/cornbunting_short_1.wav",
+      "/audio/processed/cornbunting/cornbunting_short_2.wav",
+      "/audio/processed/cornbunting/cornbunting_short_3.wav"
+    ],
+    "long": [
+      "/audio/processed/cornbunting/cornbunting_long_1.wav",
+      "/audio/processed/cornbunting/cornbunting_long_2.wav",
+      "/audio/processed/cornbunting/cornbunting_long_3.wav"
+    ]
+  },
+  "dartfordWarbler": {
+    "short": [
+      "/audio/processed/dartfordWarbler/dartfordWarbler_short_1.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_short_2.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_short_3.wav"
+    ],
+    "long": [
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_1.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_10.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_11.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_12.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_2.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_3.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_4.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_5.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_6.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_7.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_8.wav",
+      "/audio/processed/dartfordWarbler/dartfordWarbler_long_9.wav"
+    ]
+  },
+  "dipper": {
+    "short": [
+      "/audio/processed/dipper/dipper_short_1.wav",
+      "/audio/processed/dipper/dipper_short_10.wav",
+      "/audio/processed/dipper/dipper_short_11.wav",
+      "/audio/processed/dipper/dipper_short_12.wav",
+      "/audio/processed/dipper/dipper_short_13.wav",
+      "/audio/processed/dipper/dipper_short_14.wav",
+      "/audio/processed/dipper/dipper_short_15.wav",
+      "/audio/processed/dipper/dipper_short_16.wav",
+      "/audio/processed/dipper/dipper_short_17.wav",
+      "/audio/processed/dipper/dipper_short_18.wav",
+      "/audio/processed/dipper/dipper_short_19.wav",
+      "/audio/processed/dipper/dipper_short_2.wav",
+      "/audio/processed/dipper/dipper_short_20.wav",
+      "/audio/processed/dipper/dipper_short_21.wav",
+      "/audio/processed/dipper/dipper_short_22.wav",
+      "/audio/processed/dipper/dipper_short_23.wav",
+      "/audio/processed/dipper/dipper_short_24.wav",
+      "/audio/processed/dipper/dipper_short_25.wav",
+      "/audio/processed/dipper/dipper_short_26.wav",
+      "/audio/processed/dipper/dipper_short_27.wav",
+      "/audio/processed/dipper/dipper_short_28.wav",
+      "/audio/processed/dipper/dipper_short_29.wav",
+      "/audio/processed/dipper/dipper_short_3.wav",
+      "/audio/processed/dipper/dipper_short_30.wav",
+      "/audio/processed/dipper/dipper_short_31.wav",
+      "/audio/processed/dipper/dipper_short_32.wav",
+      "/audio/processed/dipper/dipper_short_33.wav",
+      "/audio/processed/dipper/dipper_short_34.wav",
+      "/audio/processed/dipper/dipper_short_35.wav",
+      "/audio/processed/dipper/dipper_short_36.wav",
+      "/audio/processed/dipper/dipper_short_37.wav",
+      "/audio/processed/dipper/dipper_short_38.wav",
+      "/audio/processed/dipper/dipper_short_39.wav",
+      "/audio/processed/dipper/dipper_short_4.wav",
+      "/audio/processed/dipper/dipper_short_40.wav",
+      "/audio/processed/dipper/dipper_short_41.wav",
+      "/audio/processed/dipper/dipper_short_42.wav",
+      "/audio/processed/dipper/dipper_short_43.wav",
+      "/audio/processed/dipper/dipper_short_5.wav",
+      "/audio/processed/dipper/dipper_short_6.wav",
+      "/audio/processed/dipper/dipper_short_7.wav",
+      "/audio/processed/dipper/dipper_short_8.wav",
+      "/audio/processed/dipper/dipper_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/dipper/dipper_long_1.wav",
+      "/audio/processed/dipper/dipper_long_2.wav",
+      "/audio/processed/dipper/dipper_long_3.wav",
+      "/audio/processed/dipper/dipper_long_4.wav"
+    ]
+  },
+  "dunnock": {
+    "short": [
+      "/audio/processed/dunnock/dunnock_short_1.wav"
+    ],
+    "long": [
+      "/audio/processed/dunnock/dunnock_long_1.wav",
+      "/audio/processed/dunnock/dunnock_long_2.wav",
+      "/audio/processed/dunnock/dunnock_long_3.wav",
+      "/audio/processed/dunnock/dunnock_long_4.wav",
+      "/audio/processed/dunnock/dunnock_long_5.wav"
+    ]
+  },
+  "greatTit": {
+    "short": [
+      "/audio/processed/greatTit/greatTit_short_1.wav",
+      "/audio/processed/greatTit/greatTit_short_10.wav",
+      "/audio/processed/greatTit/greatTit_short_11.wav",
+      "/audio/processed/greatTit/greatTit_short_12.wav",
+      "/audio/processed/greatTit/greatTit_short_13.wav",
+      "/audio/processed/greatTit/greatTit_short_14.wav",
+      "/audio/processed/greatTit/greatTit_short_15.wav",
+      "/audio/processed/greatTit/greatTit_short_16.wav",
+      "/audio/processed/greatTit/greatTit_short_17.wav",
+      "/audio/processed/greatTit/greatTit_short_18.wav",
+      "/audio/processed/greatTit/greatTit_short_19.wav",
+      "/audio/processed/greatTit/greatTit_short_2.wav",
+      "/audio/processed/greatTit/greatTit_short_20.wav",
+      "/audio/processed/greatTit/greatTit_short_21.wav",
+      "/audio/processed/greatTit/greatTit_short_22.wav",
+      "/audio/processed/greatTit/greatTit_short_23.wav",
+      "/audio/processed/greatTit/greatTit_short_24.wav",
+      "/audio/processed/greatTit/greatTit_short_25.wav",
+      "/audio/processed/greatTit/greatTit_short_26.wav",
+      "/audio/processed/greatTit/greatTit_short_27.wav",
+      "/audio/processed/greatTit/greatTit_short_28.wav",
+      "/audio/processed/greatTit/greatTit_short_29.wav",
+      "/audio/processed/greatTit/greatTit_short_3.wav",
+      "/audio/processed/greatTit/greatTit_short_30.wav",
+      "/audio/processed/greatTit/greatTit_short_31.wav",
+      "/audio/processed/greatTit/greatTit_short_32.wav",
+      "/audio/processed/greatTit/greatTit_short_33.wav",
+      "/audio/processed/greatTit/greatTit_short_34.wav",
+      "/audio/processed/greatTit/greatTit_short_35.wav",
+      "/audio/processed/greatTit/greatTit_short_36.wav",
+      "/audio/processed/greatTit/greatTit_short_37.wav",
+      "/audio/processed/greatTit/greatTit_short_38.wav",
+      "/audio/processed/greatTit/greatTit_short_39.wav",
+      "/audio/processed/greatTit/greatTit_short_4.wav",
+      "/audio/processed/greatTit/greatTit_short_40.wav",
+      "/audio/processed/greatTit/greatTit_short_41.wav",
+      "/audio/processed/greatTit/greatTit_short_42.wav",
+      "/audio/processed/greatTit/greatTit_short_43.wav",
+      "/audio/processed/greatTit/greatTit_short_44.wav",
+      "/audio/processed/greatTit/greatTit_short_45.wav",
+      "/audio/processed/greatTit/greatTit_short_46.wav",
+      "/audio/processed/greatTit/greatTit_short_47.wav",
+      "/audio/processed/greatTit/greatTit_short_48.wav",
+      "/audio/processed/greatTit/greatTit_short_49.wav",
+      "/audio/processed/greatTit/greatTit_short_5.wav",
+      "/audio/processed/greatTit/greatTit_short_50.wav",
+      "/audio/processed/greatTit/greatTit_short_51.wav",
+      "/audio/processed/greatTit/greatTit_short_52.wav",
+      "/audio/processed/greatTit/greatTit_short_53.wav",
+      "/audio/processed/greatTit/greatTit_short_6.wav",
+      "/audio/processed/greatTit/greatTit_short_7.wav",
+      "/audio/processed/greatTit/greatTit_short_8.wav",
+      "/audio/processed/greatTit/greatTit_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/greatTit/greatTit_long_1.wav"
+    ]
+  },
+  "greatgreyshrike": {
+    "short": [
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_1.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_10.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_11.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_12.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_13.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_14.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_15.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_16.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_17.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_18.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_19.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_2.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_20.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_21.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_22.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_23.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_3.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_4.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_5.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_6.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_7.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_8.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_1.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_10.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_11.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_12.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_2.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_3.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_4.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_5.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_6.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_7.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_8.wav",
+      "/audio/processed/greatgreyshrike/greatgreyshrike_long_9.wav"
+    ]
+  },
+  "lesserRedpoll": {
+    "short": [
+      "/audio/processed/lesserRedpoll/lesserRedpoll_short_1.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_short_2.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_short_3.wav"
+    ],
+    "long": [
+      "/audio/processed/lesserRedpoll/lesserRedpoll_long_1.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_long_2.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_long_3.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_long_4.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_long_5.wav",
+      "/audio/processed/lesserRedpoll/lesserRedpoll_long_6.wav"
+    ]
+  },
+  "linnet": {
+    "short": [
+      "/audio/processed/linnet/linnet_short_1.wav",
+      "/audio/processed/linnet/linnet_short_10.wav",
+      "/audio/processed/linnet/linnet_short_11.wav",
+      "/audio/processed/linnet/linnet_short_12.wav",
+      "/audio/processed/linnet/linnet_short_13.wav",
+      "/audio/processed/linnet/linnet_short_14.wav",
+      "/audio/processed/linnet/linnet_short_15.wav",
+      "/audio/processed/linnet/linnet_short_16.wav",
+      "/audio/processed/linnet/linnet_short_17.wav",
+      "/audio/processed/linnet/linnet_short_18.wav",
+      "/audio/processed/linnet/linnet_short_19.wav",
+      "/audio/processed/linnet/linnet_short_2.wav",
+      "/audio/processed/linnet/linnet_short_20.wav",
+      "/audio/processed/linnet/linnet_short_21.wav",
+      "/audio/processed/linnet/linnet_short_22.wav",
+      "/audio/processed/linnet/linnet_short_23.wav",
+      "/audio/processed/linnet/linnet_short_24.wav",
+      "/audio/processed/linnet/linnet_short_25.wav",
+      "/audio/processed/linnet/linnet_short_26.wav",
+      "/audio/processed/linnet/linnet_short_27.wav",
+      "/audio/processed/linnet/linnet_short_28.wav",
+      "/audio/processed/linnet/linnet_short_3.wav",
+      "/audio/processed/linnet/linnet_short_4.wav",
+      "/audio/processed/linnet/linnet_short_5.wav",
+      "/audio/processed/linnet/linnet_short_6.wav",
+      "/audio/processed/linnet/linnet_short_7.wav",
+      "/audio/processed/linnet/linnet_short_8.wav",
+      "/audio/processed/linnet/linnet_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/linnet/linnet_long_1.wav",
+      "/audio/processed/linnet/linnet_long_2.wav"
+    ]
+  },
+  "mistleThrush": {
+    "short": [
+      "/audio/processed/mistleThrush/mistleThrush_short_1.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_10.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_11.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_12.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_13.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_14.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_15.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_16.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_17.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_18.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_2.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_3.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_4.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_5.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_6.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_7.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_8.wav",
+      "/audio/processed/mistleThrush/mistleThrush_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/mistleThrush/mistleThrush_long_1.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_10.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_11.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_12.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_13.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_14.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_15.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_2.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_3.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_4.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_5.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_6.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_7.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_8.wav",
+      "/audio/processed/mistleThrush/mistleThrush_long_9.wav"
+    ]
+  },
+  "nuthatch": {
+    "short": [
+      "/audio/processed/nuthatch/nuthatch_short_.wav",
+      "/audio/processed/nuthatch/nuthatch_short_1.wav",
+      "/audio/processed/nuthatch/nuthatch_short_2.wav",
+      "/audio/processed/nuthatch/nuthatch_short_3.wav",
+      "/audio/processed/nuthatch/nuthatch_short_4.wav",
+      "/audio/processed/nuthatch/nuthatch_short_5.wav",
+      "/audio/processed/nuthatch/nuthatch_short_6.wav"
+    ],
+    "long": [
+      "/audio/processed/nuthatch/nuthatch_long_2.wav",
+      "/audio/processed/nuthatch/nuthatch_long_3.wav",
+      "/audio/processed/nuthatch/nuthatch_long_4.wav"
+    ]
+  },
+  "robin": {
+    "short": [
+      "/audio/processed/robin/robin_short_1.wav",
+      "/audio/processed/robin/robin_short_11.wav",
+      "/audio/processed/robin/robin_short_2.wav",
+      "/audio/processed/robin/robin_short_3.wav"
+    ],
+    "long": [
+      "/audio/processed/robin/robin_long_13.wav",
+      "/audio/processed/robin/robin_long_14.wav",
+      "/audio/processed/robin/robin_long_15.wav",
+      "/audio/processed/robin/robin_long_16.wav",
+      "/audio/processed/robin/robin_long_2.wav",
+      "/audio/processed/robin/robin_long_21.wav",
+      "/audio/processed/robin/robin_long_22.wav",
+      "/audio/processed/robin/robin_long_23.wav",
+      "/audio/processed/robin/robin_long_3.wav",
+      "/audio/processed/robin/robin_long_4.wav",
+      "/audio/processed/robin/robin_long_5.wav",
+      "/audio/processed/robin/robin_long_6.wav",
+      "/audio/processed/robin/robin_long_7.wav",
+      "/audio/processed/robin/robin_long_8.wav",
+      "/audio/processed/robin/robin_long_9.wav"
+    ]
+  },
+  "skylark": {
+    "short": [
+      "/audio/processed/skylark/skylark_short_1.wav",
+      "/audio/processed/skylark/skylark_short_10.wav",
+      "/audio/processed/skylark/skylark_short_11.wav",
+      "/audio/processed/skylark/skylark_short_12.wav",
+      "/audio/processed/skylark/skylark_short_2.wav",
+      "/audio/processed/skylark/skylark_short_3.wav",
+      "/audio/processed/skylark/skylark_short_4.wav",
+      "/audio/processed/skylark/skylark_short_5.wav",
+      "/audio/processed/skylark/skylark_short_6.wav",
+      "/audio/processed/skylark/skylark_short_7.wav",
+      "/audio/processed/skylark/skylark_short_8.wav",
+      "/audio/processed/skylark/skylark_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/skylark/skylark_long_1.wav",
+      "/audio/processed/skylark/skylark_long_10.wav",
+      "/audio/processed/skylark/skylark_long_11.wav",
+      "/audio/processed/skylark/skylark_long_12.wav",
+      "/audio/processed/skylark/skylark_long_13.wav",
+      "/audio/processed/skylark/skylark_long_14.wav",
+      "/audio/processed/skylark/skylark_long_15.wav",
+      "/audio/processed/skylark/skylark_long_16.wav",
+      "/audio/processed/skylark/skylark_long_17.wav",
+      "/audio/processed/skylark/skylark_long_18.wav",
+      "/audio/processed/skylark/skylark_long_19.wav",
+      "/audio/processed/skylark/skylark_long_2.wav",
+      "/audio/processed/skylark/skylark_long_20.wav",
+      "/audio/processed/skylark/skylark_long_21.wav",
+      "/audio/processed/skylark/skylark_long_22.wav",
+      "/audio/processed/skylark/skylark_long_23.wav",
+      "/audio/processed/skylark/skylark_long_24.wav",
+      "/audio/processed/skylark/skylark_long_3.wav",
+      "/audio/processed/skylark/skylark_long_4.wav",
+      "/audio/processed/skylark/skylark_long_5.wav",
+      "/audio/processed/skylark/skylark_long_6.wav",
+      "/audio/processed/skylark/skylark_long_7.wav",
+      "/audio/processed/skylark/skylark_long_8.wav",
+      "/audio/processed/skylark/skylark_long_9.wav"
+    ]
+  },
+  "snipe": {
+    "short": [
+      "/audio/processed/snipe/snipe_short_1.wav",
+      "/audio/processed/snipe/snipe_short_2.wav"
+    ],
+    "long": [
+      "/audio/processed/snipe/snipe_long_1.wav",
+      "/audio/processed/snipe/snipe_long_2.wav"
+    ]
+  },
+  "starling": {
+    "short": [
+      "/audio/processed/starling/starling_short_1.wav",
+      "/audio/processed/starling/starling_short_2.wav",
+      "/audio/processed/starling/starling_short_3.wav",
+      "/audio/processed/starling/starling_short_4.wav"
+    ],
+    "long": [
+      "/audio/processed/starling/starling_long_1.wav"
+    ]
+  },
+  "throstle": {
+    "short": [
+      "/audio/processed/throstle/throstle_short_1.wav",
+      "/audio/processed/throstle/throstle_short_10.wav",
+      "/audio/processed/throstle/throstle_short_11.wav",
+      "/audio/processed/throstle/throstle_short_12.wav",
+      "/audio/processed/throstle/throstle_short_13.wav",
+      "/audio/processed/throstle/throstle_short_14.wav",
+      "/audio/processed/throstle/throstle_short_15.wav",
+      "/audio/processed/throstle/throstle_short_16.wav",
+      "/audio/processed/throstle/throstle_short_17.wav",
+      "/audio/processed/throstle/throstle_short_18.wav",
+      "/audio/processed/throstle/throstle_short_19.wav",
+      "/audio/processed/throstle/throstle_short_2.wav",
+      "/audio/processed/throstle/throstle_short_20.wav",
+      "/audio/processed/throstle/throstle_short_21.wav",
+      "/audio/processed/throstle/throstle_short_22.wav",
+      "/audio/processed/throstle/throstle_short_23.wav",
+      "/audio/processed/throstle/throstle_short_24.wav",
+      "/audio/processed/throstle/throstle_short_25.wav",
+      "/audio/processed/throstle/throstle_short_26.wav",
+      "/audio/processed/throstle/throstle_short_27.wav",
+      "/audio/processed/throstle/throstle_short_28.wav",
+      "/audio/processed/throstle/throstle_short_29.wav",
+      "/audio/processed/throstle/throstle_short_3.wav",
+      "/audio/processed/throstle/throstle_short_30.wav",
+      "/audio/processed/throstle/throstle_short_31.wav",
+      "/audio/processed/throstle/throstle_short_32.wav",
+      "/audio/processed/throstle/throstle_short_33.wav",
+      "/audio/processed/throstle/throstle_short_34.wav",
+      "/audio/processed/throstle/throstle_short_35.wav",
+      "/audio/processed/throstle/throstle_short_36.wav",
+      "/audio/processed/throstle/throstle_short_37.wav",
+      "/audio/processed/throstle/throstle_short_38.wav",
+      "/audio/processed/throstle/throstle_short_39.wav",
+      "/audio/processed/throstle/throstle_short_4.wav",
+      "/audio/processed/throstle/throstle_short_40.wav",
+      "/audio/processed/throstle/throstle_short_41.wav",
+      "/audio/processed/throstle/throstle_short_5.wav",
+      "/audio/processed/throstle/throstle_short_6.wav",
+      "/audio/processed/throstle/throstle_short_7.wav",
+      "/audio/processed/throstle/throstle_short_8.wav",
+      "/audio/processed/throstle/throstle_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/throstle/throstle_long_1.wav",
+      "/audio/processed/throstle/throstle_long_10.wav",
+      "/audio/processed/throstle/throstle_long_11.wav",
+      "/audio/processed/throstle/throstle_long_12.wav",
+      "/audio/processed/throstle/throstle_long_13.wav",
+      "/audio/processed/throstle/throstle_long_14.wav",
+      "/audio/processed/throstle/throstle_long_15.wav",
+      "/audio/processed/throstle/throstle_long_16.wav",
+      "/audio/processed/throstle/throstle_long_2.wav",
+      "/audio/processed/throstle/throstle_long_3.wav",
+      "/audio/processed/throstle/throstle_long_4.wav",
+      "/audio/processed/throstle/throstle_long_5.wav",
+      "/audio/processed/throstle/throstle_long_6.wav",
+      "/audio/processed/throstle/throstle_long_7.wav",
+      "/audio/processed/throstle/throstle_long_8.wav",
+      "/audio/processed/throstle/throstle_long_9.wav"
+    ]
+  },
+  "woodlark": {
+    "short": [
+      "/audio/processed/woodlark/woodlark_short_1.wav",
+      "/audio/processed/woodlark/woodlark_short_10.wav",
+      "/audio/processed/woodlark/woodlark_short_11.wav",
+      "/audio/processed/woodlark/woodlark_short_12.wav",
+      "/audio/processed/woodlark/woodlark_short_13.wav",
+      "/audio/processed/woodlark/woodlark_short_14.wav",
+      "/audio/processed/woodlark/woodlark_short_15.wav",
+      "/audio/processed/woodlark/woodlark_short_16.wav",
+      "/audio/processed/woodlark/woodlark_short_17.wav",
+      "/audio/processed/woodlark/woodlark_short_18.wav",
+      "/audio/processed/woodlark/woodlark_short_19.wav",
+      "/audio/processed/woodlark/woodlark_short_2.wav",
+      "/audio/processed/woodlark/woodlark_short_20.wav",
+      "/audio/processed/woodlark/woodlark_short_21.wav",
+      "/audio/processed/woodlark/woodlark_short_22.wav",
+      "/audio/processed/woodlark/woodlark_short_23.wav",
+      "/audio/processed/woodlark/woodlark_short_24.wav",
+      "/audio/processed/woodlark/woodlark_short_25.wav",
+      "/audio/processed/woodlark/woodlark_short_26.wav",
+      "/audio/processed/woodlark/woodlark_short_27.wav",
+      "/audio/processed/woodlark/woodlark_short_28.wav",
+      "/audio/processed/woodlark/woodlark_short_29.wav",
+      "/audio/processed/woodlark/woodlark_short_3.wav",
+      "/audio/processed/woodlark/woodlark_short_30.wav",
+      "/audio/processed/woodlark/woodlark_short_31.wav",
+      "/audio/processed/woodlark/woodlark_short_32.wav",
+      "/audio/processed/woodlark/woodlark_short_4.wav",
+      "/audio/processed/woodlark/woodlark_short_5.wav",
+      "/audio/processed/woodlark/woodlark_short_6.wav",
+      "/audio/processed/woodlark/woodlark_short_7.wav",
+      "/audio/processed/woodlark/woodlark_short_8.wav",
+      "/audio/processed/woodlark/woodlark_short_9.wav"
+    ],
+    "long": [
+      "/audio/processed/woodlark/woodlark_long_1.wav",
+      "/audio/processed/woodlark/woodlark_long_10.wav",
+      "/audio/processed/woodlark/woodlark_long_11.wav",
+      "/audio/processed/woodlark/woodlark_long_12.wav",
+      "/audio/processed/woodlark/woodlark_long_13.wav",
+      "/audio/processed/woodlark/woodlark_long_2.wav",
+      "/audio/processed/woodlark/woodlark_long_3.wav",
+      "/audio/processed/woodlark/woodlark_long_4.wav",
+      "/audio/processed/woodlark/woodlark_long_5.wav",
+      "/audio/processed/woodlark/woodlark_long_6.wav",
+      "/audio/processed/woodlark/woodlark_long_7.wav",
+      "/audio/processed/woodlark/woodlark_long_8.wav",
+      "/audio/processed/woodlark/woodlark_long_9.wav"
+    ]
+  },
+  "wren": {
+    "short": [
+      "/audio/processed/wren/wren_short_1.wav",
+      "/audio/processed/wren/wren_short_2.wav",
+      "/audio/processed/wren/wren_short_3.wav",
+      "/audio/processed/wren/wren_short_4.wav"
+    ],
+    "long": [
+      "/audio/processed/wren/wren_long_2.wav",
+      "/audio/processed/wren/wren_long_3.wav",
+      "/audio/processed/wren/wren_long_4.wav",
+      "/audio/processed/wren/wren_long_5.wav",
+      "/audio/processed/wren/wren_long_6.wav"
+    ]
+  },
+  "yellowhammer": {
+    "short": [
+      "/audio/processed/yellowhammer/yellowhammer_short_1.wav",
+      "/audio/processed/yellowhammer/yellowhammer_short_2.wav",
+      "/audio/processed/yellowhammer/yellowhammer_short_3.wav",
+      "/audio/processed/yellowhammer/yellowhammer_short_4.wav"
+    ],
+    "long": [
+      "/audio/processed/yellowhammer/yellowhammer_long_1.wav",
+      "/audio/processed/yellowhammer/yellowhammer_long_3.wav",
+      "/audio/processed/yellowhammer/yellowhammer_long_4.wav",
+      "/audio/processed/yellowhammer/yellowhammer_long_5.wav",
+      "/audio/processed/yellowhammer/yellowhammer_long_6.wav"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+/** Morse code mapping — port of src/bird_tweeter.py */
+export const MORSE_CODE_DICT = {
+  A: '.-',
+  B: '-...',
+  C: '-.-.',
+  D: '-..',
+  E: '.',
+  F: '..-.',
+  G: '--.',
+  H: '....',
+  I: '..',
+  J: '.---',
+  K: '-.-',
+  L: '.-..',
+  M: '--',
+  N: '-.',
+  O: '---',
+  P: '.--.',
+  Q: '--.-',
+  R: '.-.',
+  S: '...',
+  T: '-',
+  U: '..-',
+  V: '...-',
+  W: '.--',
+  X: '-..-',
+  Y: '-.--',
+  Z: '--..',
+  ' ': ' ',
+};
+
+/**
+ * @param {string} name
+ * @returns {string}
+ */
+export function nameToMorse(name) {
+  return name
+    .split('')
+    .map((char) => MORSE_CODE_DICT[char.toUpperCase()] ?? '')
+    .join(' ');
+}
